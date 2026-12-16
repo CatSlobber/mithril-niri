@@ -130,6 +130,14 @@ modules:
             - old: OpenCL-ICD-Loader
               new: ocl-icd
 
+    - type: dnf
+      repos:
+        copr:
+        - peterwu/rendezvous
+      install:
+        packages:
+          - bibata-cursor-themes
+
     - from-file: common/proprietary-modules.yml
 
     - type: script
