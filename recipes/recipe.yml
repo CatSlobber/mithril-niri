@@ -13,4 +13,13 @@ modules:
       - source: system
         destination: /
 
+modules:
+  - from-file: 10-sddm.yml
+  - from-file: 20-common.yml
+  - from-file: 30-nvidia.yml
+  - from-file: 40-niri.yml
+  - from-file: 50-xdg-desktop-portal.yml
+  - from-file: 60-flakpak.yml
+  - from-file: final.yml
+
   - type: signing
