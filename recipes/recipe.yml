@@ -13,19 +13,6 @@ modules:
       - source: system
         destination: /
 
-  - type: dnf
-    repos:
-      copr:
-        - atim/starship
-    install:
-      packages:
-        - micro
-        - starship
-    remove:
-      packages:
-        - firefox
-        - firefox-langpacks
-
   - type: default-flatpaks
     configurations:
       - notify: true
