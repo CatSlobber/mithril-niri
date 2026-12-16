@@ -148,10 +148,6 @@ modules:
       include:
         - zz1-wayblue-theming.gschema.override
 
-    - type: script
-      scripts:
-        - addbrewjustimport.sh
-
     - type: systemd
       user:
         enabled:
