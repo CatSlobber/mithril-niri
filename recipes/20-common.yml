@@ -153,5 +153,4 @@ modules:
         enabled:
           - wayblue-update-verification.service
 
-    - type: wayblue-signing
-      source: local
+    - type: signing
