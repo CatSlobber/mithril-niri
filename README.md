@@ -1,5 +1,15 @@
 # mithril-niri &nbsp; [![bluebuild build badge](https://github.com/catslobber/mithril-niri/actions/workflows/build.yml/badge.svg)](https://github.com/catslobber/mithril-niri/actions/workflows/build.yml)
 
+To Do:
+-upload remaining files from wayblue repo
+-change all fedora version tags to 45
+-trim list of packages
+-add intel gpu drivers
+-add flatpaks
+-add adwaita icons, bibata cursors
+-customize desktop
+-add animations
+
 See the [BlueBuild docs](https://blue-build.org/how-to/setup/) for quick setup instructions for setting up your own repository based on this template.
 
 After setup, it is recommended you update this README to describe your custom image.
