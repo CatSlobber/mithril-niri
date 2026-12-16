@@ -104,6 +104,8 @@ modules:
           - gvfs-fuse
           - gvfs-archive
           - android-tools
+          - libimobiledevice-utils
+          - libratbag-ratbagd
 
         # screenshot
           - slurp
@@ -124,6 +126,7 @@ modules:
           - paper-icon-theme
           - breeze-icon-theme 
           - papirus-icon-theme
+          - ocean-sound-theme
       replace:
         - from-repo: fedora
           packages:
