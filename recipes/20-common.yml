@@ -106,6 +106,7 @@ modules:
           - android-tools
           - libimobiledevice-utils
           - libratbag-ratbagd
+          - solaar-udev
 
         # screenshot
           - slurp
