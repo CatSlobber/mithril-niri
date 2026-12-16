@@ -1,13 +1,12 @@
 # mithril-niri &nbsp; [![bluebuild build badge](https://github.com/catslobber/mithril-niri/actions/workflows/build.yml/badge.svg)](https://github.com/catslobber/mithril-niri/actions/workflows/build.yml)
 
 To Do:
-- upload remaining files from wayblue repo
-- change all fedora version tags to 45
+- upload remaining files from wayblue repo (system & systemd folders)
 - trim list of packages
-- add intel gpu drivers
+- remove rpmfusion, ensure negativo17 remains configured
 - add flatpaks
 - add adwaita icons, bibata cursors
-- customize desktop
+- customize shell
 - add animations
 
 See the [BlueBuild docs](https://blue-build.org/how-to/setup/) for quick setup instructions for setting up your own repository based on this template.
