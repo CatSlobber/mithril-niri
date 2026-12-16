@@ -138,7 +138,7 @@ modules:
         packages:
           - bibata-cursor-themes
 
-    - from-file: common/proprietary-modules.yml
+    - from-file: proprietary-modules.yml
 
     - type: script
       scripts:
