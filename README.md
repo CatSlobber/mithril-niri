@@ -1,10 +1,10 @@
 # mithril-niri &nbsp; [![bluebuild build badge](https://github.com/catslobber/mithril-niri/actions/workflows/build.yml/badge.svg)](https://github.com/catslobber/mithril-niri/actions/workflows/build.yml)
 
 To Do:
-- upload remaining files from wayblue repo (system & systemd folders)
 - trim list of packages
 - ensure negativo17 remains configured
 - add flatpaks
+- add system + flatpak update services
 - customize shell
 - add animations
 
