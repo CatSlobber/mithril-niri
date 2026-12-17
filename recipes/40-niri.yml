@@ -1,15 +1,17 @@
 modules:
     - type: dnf
       install:
-        - niri
-        - waybar
-        - xdg-desktop-portal-wlr
-        - xdg-desktop-portal-gtk
-        - alacritty
-        - fuzzel
-        - swaylock
-        - swayidle
-        - swaybg
+        install-weak-deps: false
+        packages:
+          - niri
+          - waybar
+          - xdg-desktop-portal-wlr
+          - xdg-desktop-portal-gtk
+          - alacritty
+          - fuzzel
+          - swaylock
+          - swayidle
+          - swaybg
 
     - type: files
       files:
