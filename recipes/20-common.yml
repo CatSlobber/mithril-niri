@@ -32,7 +32,6 @@ modules:
 
     - type: script
       scripts:
-        - installandroidudev.sh
         - ensureautoupdates.sh
         - addimageinfo.sh
 
