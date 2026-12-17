@@ -15,9 +15,9 @@
 modules:
   - type: akmods
     nvidia-driver: nvidia-open
-    base: main
-    install:
-      - xone
+#    base: main
+#    install:
+#      - xone
 
   - type: script
     scripts:
