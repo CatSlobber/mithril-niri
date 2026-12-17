@@ -123,6 +123,7 @@ modules:
 
         # theme and GUI
           - fontawesome-fonts-all
+          - adwaita-icon-theme
           - gnome-icon-theme
           - paper-icon-theme
           - breeze-icon-theme 
