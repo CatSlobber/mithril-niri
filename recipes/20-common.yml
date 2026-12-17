@@ -72,6 +72,14 @@ modules:
           - p7zip
           - distrobox
           - steam-devices
+          - libratbag-ratbagd
+          - solaar-udev
+
+        # virtuaization
+          - libvirt
+          - libvirt-client
+          - libvirt-nss
+          - virt-manager
           
         # sound
           - wireplumber
@@ -105,8 +113,6 @@ modules:
           - gvfs-archive
           - android-tools
           - libimobiledevice-utils
-          - libratbag-ratbagd
-          - solaar-udev
 
         # screenshot
           - slurp
