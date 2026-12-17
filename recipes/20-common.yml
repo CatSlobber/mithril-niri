@@ -49,10 +49,8 @@ modules:
           - xorg-x11-server-Xwayland
           - headsetcontrol
           - mediainfo
-          - polkit
           - xfce-polkit 
           - fprintd-pam
-          - xdg-user-dirs
           - dbus-tools
           - dbus-daemon
           - wl-clipboard
@@ -65,9 +63,7 @@ modules:
           - google-noto-emoji-fonts
           - gnome-disk-utility
           - ddcutil
-          - openssl
           - vim
-          - just
           - alsa-firmware
           - p7zip
           - distrobox
@@ -110,7 +106,6 @@ modules:
           - gvfs-smb
           - gvfs-nfs
           - gvfs-fuse
-          - gvfs-archive
           - android-tools
           - libimobiledevice-utils
 
@@ -129,10 +124,8 @@ modules:
 
         # theme and GUI
           - fontawesome-fonts-all
-          - adwaita-icon-theme
           - gnome-icon-theme
           - paper-icon-theme
-          - breeze-icon-theme 
           - papirus-icon-theme
           - ocean-sound-theme
       replace:
