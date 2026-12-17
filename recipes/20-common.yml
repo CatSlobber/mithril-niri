@@ -13,6 +13,7 @@ modules:
       install:
         install-weak-deps: false
         packages:
+          - dnf5-plugins
           - just
           - powerstat
 
