@@ -155,9 +155,4 @@ modules:
       include:
         - zz1-wayblue-theming.gschema.override
 
-    - type: systemd
-      user:
-        enabled:
-          - wayblue-update-verification.service
-
     - type: signing
