@@ -3,9 +3,8 @@
 To Do:
 - upload remaining files from wayblue repo (system & systemd folders)
 - trim list of packages
-- remove rpmfusion, ensure negativo17 remains configured
+- ensure negativo17 remains configured
 - add flatpaks
-- add adwaita icons, bibata cursors
 - customize shell
 - add animations
 
