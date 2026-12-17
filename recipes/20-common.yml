@@ -144,12 +144,12 @@ modules:
 
     - from-file: proprietary-modules.yml
 
-#    - type: files
-#      files:
-#        - source: system/usr
-#          destination: /usr
-#        - source: system/etc
-#          destination: /etc
+    - type: files
+      files:
+        - source: system/usr
+          destination: /usr
+        - source: system/etc
+          destination: /etc
 
     - type: gschema-overrides
       include:
