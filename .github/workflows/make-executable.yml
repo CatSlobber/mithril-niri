@@ -1,0 +1,28 @@
+name: Make Executable
+
+on:
+  workflow_dispatch: # Allows you to run this manually with a button click
+
+jobs:
+  chmod:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Change permission 1
+        run: chmod +x files/system/etc/gdm/gdm-useradd
+
+      - name: Change permission 2
+        run: chmod +x files/system/etc/sddm/sddm-useradd
+
+      - name: Change permission 3
+        run: chmod +x files/system/niri/usr/bin/startniri
+       
+
+      - name: Commit and Push changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: make mithril-update.sh executable"
+          git push
