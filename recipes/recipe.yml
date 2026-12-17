@@ -13,7 +13,6 @@ modules:
       - source: system
         destination: /
 
-modules:
   - from-file: 10-sddm.yml
   - from-file: 20-common.yml
   - from-file: 30-nvidia.yml
