@@ -19,7 +19,7 @@ modules:
     install:
       - xone
 
-  - type:
+  - type: script
     scripts:
       - removeunusedrepos.sh
       - setearlyloading.sh
