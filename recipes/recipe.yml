@@ -15,8 +15,8 @@ modules:
 
   - from-file: 10-sddm.yml
   - from-file: 20-common.yml
-  - from-file: 30-nvidia.yml
+  - from-file: 30-nvidia-open.yml
   - from-file: 40-niri.yml
   - from-file: 50-xdg-desktop-portal.yml
-  - from-file: 60-flakpak.yml
+  - from-file: 60-flatpak.yml
   - from-file: final.yml
