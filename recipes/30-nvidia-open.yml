@@ -18,6 +18,8 @@ modules:
     base: main
     install:
       - xone
+
+  - type:
     scripts:
       - removeunusedrepos.sh
       - setearlyloading.sh
