@@ -3,6 +3,8 @@
 To Do:
 - trim list of packages
 - ensure negativo17 remains configured
+- negativo17 steam
+- ublue-os xone akmod
 - add flatpaks
 - add system + flatpak update services
 - customize shell
