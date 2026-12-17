@@ -144,11 +144,6 @@ modules:
 
     - from-file: proprietary-modules.yml
 
-    - type: script
-      scripts:
-        - installrpmfusion.sh
-        - removeunusedrepos.sh
-
     - type: files
       files:
         - source: system/usr
