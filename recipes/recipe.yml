@@ -7,12 +7,6 @@ description: This is my personal OS image.
 base-image: quay.io/fedora/fedora-bootc
 image-version: 45
 
-modules:
-  - type: files
-    files:
-      - source: system
-        destination: /
-
   - from-file: 10-sddm.yml
   - from-file: 20-common.yml
   - from-file: 30-nvidia-open.yml
