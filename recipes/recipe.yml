@@ -20,3 +20,5 @@ modules:
   - from-file: 50-xdg-desktop-portal.yml
   - from-file: 60-flatpak.yml
   - from-file: final.yml
+
+  - type: signing
