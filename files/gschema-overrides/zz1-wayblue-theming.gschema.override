@@ -1,4 +1,5 @@
 [org.gnome.desktop.interface]
 gtk-theme='Adwaita-dark' 
 color-scheme='prefer-dark'
-icon-theme='Papirus'
+icon-theme='Adwaita'
+cursor-theme='Bibata-Original-Classic'
